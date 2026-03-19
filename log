@@ -86,3 +86,13 @@ exercises.c:71:24: error: comparison between pointer and integer [-Werror]
       |                        ^~
 cc1: all warnings being treated as errors
 9ca4871
+Thu Mar 19 07:23:52 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:71:24: error: lvalue required as left operand of assignment
+   71 |          if ((int*)aux = elem)
+      |                        ^
+a2faefb
