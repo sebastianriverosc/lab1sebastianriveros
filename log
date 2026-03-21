@@ -166,3 +166,13 @@ Sat Mar 21 08:26:34 PM UTC 2026:
  tests:  2|3
 total_score: 30/70
 2a9ff1a
+Sat Mar 21 08:43:25 PM UTC 2026: 
+ exercises.c | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:65:15: error: assignment to ‘int’ from ‘int *’ makes integer from pointer without a cast [-Wint-conversion]
+   65 |          suma += aux;
+      |               ^~
+92d9c12
