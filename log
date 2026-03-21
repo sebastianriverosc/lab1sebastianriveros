@@ -135,3 +135,17 @@ Thu Mar 19 07:27:14 PM UTC 2026:
  tests:  1|4
 total_score: 20/70
 b068a51
+Sat Mar 21 08:25:15 PM UTC 2026: 
+ exercises.c | 5 +++++
+ 1 file changed, 5 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:49:19: error: initialization of ‘int *’ from ‘size_t’ {aka ‘long unsigned int’} makes pointer from integer without a cast [-Wint-conversion]
+   49 |          int *n = i+1;
+      |                   ^
+exercises.c:49:15: error: unused variable ‘n’ [-Werror=unused-variable]
+   49 |          int *n = i+1;
+      |               ^
+cc1: all warnings being treated as errors
+7d128fe
