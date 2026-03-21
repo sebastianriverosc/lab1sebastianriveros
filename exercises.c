@@ -137,17 +137,17 @@ int parentesisBalanceados(char *cadena) {
             
          if (cadena[i] == ')')
          {
-            if (*top(pila) == 1) pop(pila);
+            if (top(pila) == 1) pop(pila);
             else return 0;
          }
          if (cadena[i] == '}')
          {
-            if (*top(pila) == 2) pop(pila);
+            if (top(pila) == 2) pop(pila);
             else return 0;
          }
          if (cadena[i] == ']')
          {
-            if (*top(pila) == 3) pop(pila);
+            if (top(pila) == 3) pop(pila);
             else return 0;
          }
       }

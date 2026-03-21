@@ -1220,3 +1220,20 @@ exercises.c:150:17: error: dereferencing ‘void *’ pointer [-Werror]
 exercises.c:150:17: error: void value not ignored as it ought to be
 cc1: all warnings being treated as errors
 91ea345
+Sat Mar 21 11:42:41 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:140:27: error: comparison between pointer and integer [-Werror]
+  140 |             if (top(pila) == 1) pop(pila);
+      |                           ^~
+exercises.c:145:27: error: comparison between pointer and integer [-Werror]
+  145 |             if (top(pila) == 2) pop(pila);
+      |                           ^~
+exercises.c:150:27: error: comparison between pointer and integer [-Werror]
+  150 |             if (top(pila) == 3) pop(pila);
+      |                           ^~
+cc1: all warnings being treated as errors
+b1ad410
