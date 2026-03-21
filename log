@@ -442,3 +442,17 @@ exercises.c:103:11: error: ‘elem’ undeclared (first use in this function)
       |           ^~~~
 exercises.c:103:11: note: each undeclared identifier is reported only once for each function it appears in
 ce34ca4
+Sat Mar 21 09:28:53 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:16: error: comparison between pointer and integer [-Werror]
+  103 |    while (elem != -1)
+      |                ^~
+exercises.c:111:16: error: comparison between pointer and integer [-Werror]
+  111 |    while (elem != -1)
+      |                ^~
+cc1: all warnings being treated as errors
+11e3e87
