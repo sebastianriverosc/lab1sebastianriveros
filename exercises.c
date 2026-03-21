@@ -64,7 +64,7 @@ int sumaLista(List *L) {
       {
          suma += *aux;
          popFront(L);
-         aux = first(L)
+         aux = first(L);
       }
    return suma;
 }
