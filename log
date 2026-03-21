@@ -1041,3 +1041,18 @@ exercises.c:133:24: error: cast to pointer from integer of different size [-Werr
       |                        ^
 cc1: all warnings being treated as errors
 293d883
+Sat Mar 21 11:09:52 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:133:25: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  133 |             push(pila, *(void *)cadena[i]);
+      |                         ^
+exercises.c:133:24: error: dereferencing ‘void *’ pointer [-Werror]
+  133 |             push(pila, *(void *)cadena[i]);
+      |                        ^~~~~~~~~~~~~~~~~~
+exercises.c:133:24: error: invalid use of void expression
+cc1: all warnings being treated as errors
+5788a68
