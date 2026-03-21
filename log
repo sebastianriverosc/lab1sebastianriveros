@@ -528,3 +528,17 @@ Sat Mar 21 09:44:23 PM UTC 2026:
  1 file changed, 4 insertions(+), 4 deletions(-)
  tests:  0|0
 1c2f5e5
+Sat Mar 21 09:51:34 PM UTC 2026: 
+ exercises.c | 11 +++++------
+ 1 file changed, 5 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:110:19: error: comparison between pointer and integer [-Werror]
+  110 |    while (top(P3) != -1)
+      |                   ^~
+cc1: all warnings being treated as errors
+2578c9e

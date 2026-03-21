@@ -99,20 +99,19 @@ Puedes usar una pila auxiliar.
 
 void copia_pila(Stack* P1, Stack* P2) {
    Stack* P3 = create_stack();
-   int *elem = top(P1);
-   while (*elem != -1)
+   
+   while (top(P1) != -1)
    {
+      int *elem = top(P1);
       push(P3, (int*)elem);
       pop(P1);
-      elem = top(P1);
    }
 
-   elem = top(P3);
-   while (*elem != -1)
+   while (top(P3) != -1)
    {
+      int *elem = top(P3);
       push(P2, (int*)elem);
       pop(P3);
-      elem = top(P3);
    }
 }
 
