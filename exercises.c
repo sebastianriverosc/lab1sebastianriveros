@@ -63,7 +63,7 @@ int sumaLista(List *L) {
    while (aux != NULL)
       {
          suma += *aux;
-         *aux = next(L);
+         aux = next(L);
       }
    return suma;
 }
