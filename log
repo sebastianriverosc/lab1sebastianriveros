@@ -650,3 +650,32 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
       |                         ~~~~~~^~~~
 cc1: all warnings being treated as errors
 d282a3a
+Sat Mar 21 09:57:29 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:105:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  105 |       int elem = top(P1);
+      |                  ^~~
+exercises.c:106:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  106 |       push(P3, (void *)elem);
+      |                ^
+exercises.c:110:19: error: comparison between pointer and integer [-Werror]
+  110 |    while (top(P3) != -1)
+      |                   ^~
+exercises.c:112:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  112 |       int elem = top(P3);
+      |                  ^~~
+exercises.c:113:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  113 |       push(P1, (void *)elem);
+      |                ^
+exercises.c:114:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  114 |       push(P2, (void *)elem);
+      |                ^
+cc1: all warnings being treated as errors
+cd91b6f
