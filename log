@@ -149,3 +149,14 @@ exercises.c:49:15: error: unused variable ‘n’ [-Werror=unused-variable]
       |               ^
 cc1: all warnings being treated as errors
 7d128fe
+Sat Mar 21 08:26:08 PM UTC 2026: 
+ exercises.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:49:11: error: ‘n’ undeclared (first use in this function)
+   49 |          *n = i+1;
+      |           ^
+exercises.c:49:11: note: each undeclared identifier is reported only once for each function it appears in
+55860e5
