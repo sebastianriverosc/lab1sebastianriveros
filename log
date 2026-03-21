@@ -1114,3 +1114,29 @@ Sat Mar 21 11:19:54 PM UTC 2026:
  tests:  7|1
 total_score: 60/70
 7412e36
+Sat Mar 21 11:37:29 PM UTC 2026: 
+ exercises.c | 15 +++++++++------
+ 1 file changed, 9 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:138:27: error: comparison between pointer and integer [-Werror]
+  138 |             if (top(pila) == '(') pop(pila);
+      |                           ^~
+exercises.c:137:13: error: suggest explicit braces to avoid ambiguous ‘else’ [-Werror=dangling-else]
+  137 |          if (cadena[i] == ')')
+      |             ^
+exercises.c:141:27: error: comparison between pointer and integer [-Werror]
+  141 |             if (top(pila) == '{') pop(pila);
+      |                           ^~
+exercises.c:140:13: error: suggest explicit braces to avoid ambiguous ‘else’ [-Werror=dangling-else]
+  140 |          if (cadena[i] == '}')
+      |             ^
+exercises.c:144:27: error: comparison between pointer and integer [-Werror]
+  144 |             if (top(pila) == '[') pop(pila);
+      |                           ^~
+exercises.c:143:13: error: suggest explicit braces to avoid ambiguous ‘else’ [-Werror=dangling-else]
+  143 |          if (cadena[i] == ']')
+      |             ^
+cc1: all warnings being treated as errors
+ae2d434
