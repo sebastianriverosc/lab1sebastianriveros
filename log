@@ -907,3 +907,38 @@ Sat Mar 21 10:12:38 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 713f728
+Sat Mar 21 10:37:54 PM UTC 2026: 
+ exercises.c | 32 ++++++++++++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:128:21: error: comparison between pointer and integer [-Werror]
+  128 |    while (cadena[i] != NULL)
+      |                     ^~
+exercises.c:130:24: error: comparison between pointer and integer [-Werror]
+  130 |          if (cadena[i] == "(")
+      |                        ^~
+exercises.c:130:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:134:24: error: comparison between pointer and integer [-Werror]
+  134 |          if (cadena[i] == ")")
+      |                        ^~
+exercises.c:134:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:138:24: error: comparison between pointer and integer [-Werror]
+  138 |          if (cadena[i] == "{")
+      |                        ^~
+exercises.c:138:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:142:24: error: comparison between pointer and integer [-Werror]
+  142 |          if (cadena[i] == "}")
+      |                        ^~
+exercises.c:142:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:146:24: error: comparison between pointer and integer [-Werror]
+  146 |          if (cadena[i] == "[")
+      |                        ^~
+exercises.c:146:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:150:24: error: comparison between pointer and integer [-Werror]
+  150 |          if (cadena[i] == "]")
+      |                        ^~
+exercises.c:150:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
+cc1: all warnings being treated as errors
+7b8543c

@@ -124,6 +124,38 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
+   int par1, par2, lla1, lla2, cor1, cor2, i = 0;
+   while (cadena[i] != NULL)
+      {
+         if (cadena[i] == "(")
+         {
+            par1++;
+         }
+         if (cadena[i] == ")")
+         {
+            par2++;
+         }
+         if (cadena[i] == "{")
+         {
+            lla1++;
+         }
+         if (cadena[i] == "}")
+         {
+            lla2++;
+         }
+         if (cadena[i] == "[")
+         {
+            cor1++;
+         }
+         if (cadena[i] == "]")
+         {
+            cor2++;
+         }
+
+         i++;
+      }
+   if (par1 != par2 || lla1 != lla2 || cor1 != cor2)
+      return 1;
    return 0;
 }
 
