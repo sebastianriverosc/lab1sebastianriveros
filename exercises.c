@@ -141,7 +141,9 @@ int parentesisBalanceados(char *cadena) {
                pop(pila);
          }
       }
-   
-   return 1;
+   if (top(pila) == NULL)
+      return 0;
+   else
+      return 1;
 }
 
