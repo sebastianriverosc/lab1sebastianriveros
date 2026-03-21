@@ -103,15 +103,15 @@ void copia_pila(Stack* P1, Stack* P2) {
    while (*(int*)top(P1) != -1)
    {
       int elem = *(int*)top(P1);
-      push(P3, (void*)elem);
+      push(P3, elem);
       pop(P1);
    }
 
    while (*(int*)top(P3) != -1)
    {
       int elem = *(int*)top(P3);
-      push(P1, (void*)elem);
-      push(P2, (void*)elem);
+      push(P1, elem);
+      push(P2, elem);
       pop(P3);
    }
 }

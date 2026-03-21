@@ -859,3 +859,35 @@ exercises.c:114:16: error: cast to pointer from integer of different size [-Werr
       |                ^
 cc1: all warnings being treated as errors
 4945eaf
+Sat Mar 21 10:08:42 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:106:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  106 |       push(P3, elem);
+      |                ^~~~
+      |                |
+      |                int
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:113:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  113 |       push(P1, elem);
+      |                ^~~~
+      |                |
+      |                int
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:114:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  114 |       push(P2, elem);
+      |                ^~~~
+      |                |
+      |                int
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+874ee0b
