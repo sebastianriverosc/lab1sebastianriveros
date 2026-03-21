@@ -493,3 +493,33 @@ Sat Mar 21 09:35:11 PM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 60022c4
+Sat Mar 21 09:35:46 PM UTC 2026: 
+ exercises.c | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:105:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  105 |       push(P3, *elem);
+      |                ^~~~~
+      |                |
+      |                int
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:107:13: error: assignment to ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  107 |       *elem = top(P1);
+      |             ^
+exercises.c:113:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  113 |       push(P2, *elem);
+      |                ^~~~~
+      |                |
+      |                int
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:115:13: error: assignment to ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  115 |       *elem = top(P3);
+      |             ^
+2e0278c
