@@ -1030,3 +1030,14 @@ exercises.c:150:21: error: invalid type argument of unary ‘*’ (have ‘int�
   150 |          if (strcmp(*cadena[i], "]") == 0)
       |                     ^~~~~~~~~~
 9d590ed
+Sat Mar 21 11:09:38 PM UTC 2026: 
+ exercises.c | 37 +++++++++++--------------------------
+ 1 file changed, 11 insertions(+), 26 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:133:24: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  133 |             push(pila, (void *)cadena[i]);
+      |                        ^
+cc1: all warnings being treated as errors
+293d883
