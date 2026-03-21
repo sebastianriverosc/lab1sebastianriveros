@@ -100,14 +100,14 @@ Puedes usar una pila auxiliar.
 void copia_pila(Stack* P1, Stack* P2) {
    Stack* P3 = create_stack();
    
-   while (top(P1) != -1)
+   while ((int)top(P1) != -1)
    {
       void *elem = top(P1);
       push(P3, (void *)elem);
       pop(P1);
    }
 
-   while (top(P3) != -1)
+   while ((int)top(P3) != -1)
    {
       void *elem = top(P3);
       push(P1, (void *)elem);
