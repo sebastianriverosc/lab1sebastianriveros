@@ -136,14 +136,20 @@ int parentesisBalanceados(char *cadena) {
             push(pila, (void*)3);
             
          if (cadena[i] == ')')
+         {
             if (top(pila) == 1) pop(pila);
             else return 0;
+         }
          if (cadena[i] == '}')
+         {
             if (top(pila) == 2) pop(pila);
             else return 0;
+         }
          if (cadena[i] == ']')
+         {
             if (top(pila) == 3) pop(pila);
             else return 0;
+         }
       }
    if (top(pila) == NULL)
       return 1;
