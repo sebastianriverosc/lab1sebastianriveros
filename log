@@ -402,3 +402,17 @@ exercises.c:103:12: error: ‘elem’ undeclared (first use in this function)
       |            ^~~~
 exercises.c:103:12: note: each undeclared identifier is reported only once for each function it appears in
 feab5aa
+Sat Mar 21 09:26:03 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:102:4: error: expected ‘,’ or ‘;’ before ‘int’
+  102 |    int *elem = top(P1);
+      |    ^~~
+exercises.c:103:11: error: ‘elem’ undeclared (first use in this function)
+  103 |    while (elem != -1)
+      |           ^~~~
+exercises.c:103:11: note: each undeclared identifier is reported only once for each function it appears in
+43c397a
