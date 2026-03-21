@@ -45,7 +45,7 @@ List* crea_lista() {
    List* L = create_list();
    for (size_t i = 0 ; i < 10 ; i++)
       {
-         L = malloc(sizeof (int));
+         int *n = malloc(sizeof (int));
          *n = i+1;
          pushBack(L, n);
       }

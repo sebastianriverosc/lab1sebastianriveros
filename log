@@ -160,3 +160,9 @@ exercises.c:49:11: error: ‘n’ undeclared (first use in this function)
       |           ^
 exercises.c:49:11: note: each undeclared identifier is reported only once for each function it appears in
 55860e5
+Sat Mar 21 08:26:34 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  2|3
+total_score: 30/70
+2a9ff1a
