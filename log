@@ -1002,3 +1002,31 @@ exercises.c:150:27: error: passing argument 1 of ‘strcmp’ makes pointer from
       |                    ~~~~~~~~~~~~^~~~
 cc1: all warnings being treated as errors
 0cb1947
+Sat Mar 21 10:45:40 PM UTC 2026: 
+ exercises.c | 14 +++++++-------
+ 1 file changed, 7 insertions(+), 7 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:128:11: error: invalid type argument of unary ‘*’ (have ‘int’)
+  128 |    while (*cadena[i] != NULL)
+      |           ^~~~~~~~~~
+exercises.c:130:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  130 |          if (strcmp(*cadena[i], "(") == 0)
+      |                     ^~~~~~~~~~
+exercises.c:134:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  134 |          if (strcmp(*cadena[i], ")") == 0)
+      |                     ^~~~~~~~~~
+exercises.c:138:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  138 |          if (strcmp(*cadena[i], "{") == 0)
+      |                     ^~~~~~~~~~
+exercises.c:142:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  142 |          if (strcmp(*cadena[i], "}") == 0)
+      |                     ^~~~~~~~~~
+exercises.c:146:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  146 |          if (strcmp(*cadena[i], "[") == 0)
+      |                     ^~~~~~~~~~
+exercises.c:150:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  150 |          if (strcmp(*cadena[i], "]") == 0)
+      |                     ^~~~~~~~~~
+9d590ed

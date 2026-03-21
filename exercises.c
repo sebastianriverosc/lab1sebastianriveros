@@ -125,29 +125,29 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena) {
    int par1, par2, lla1, lla2, cor1, cor2, i = 0;
-   while (cadena[i] != NULL)
+   while (*cadena[i] != NULL)
       {
-         if (strcmp(cadena[i], "(") == 0)
+         if (strcmp(*cadena[i], "(") == 0)
          {
             par1++;
          }
-         if (strcmp(cadena[i], ")") == 0)
+         if (strcmp(*cadena[i], ")") == 0)
          {
             par2++;
          }
-         if (strcmp(cadena[i], "{") == 0)
+         if (strcmp(*cadena[i], "{") == 0)
          {
             lla1++;
          }
-         if (strcmp(cadena[i], "}") == 0)
+         if (strcmp(*cadena[i], "}") == 0)
          {
             lla2++;
          }
-         if (strcmp(cadena[i], "[") == 0)
+         if (strcmp(*cadena[i], "[") == 0)
          {
             cor1++;
          }
-         if (strcmp(cadena[i], "]") == 0)
+         if (strcmp(*cadena[i], "]") == 0)
          {
             cor2++;
          }
