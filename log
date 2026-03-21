@@ -1237,3 +1237,20 @@ exercises.c:150:27: error: comparison between pointer and integer [-Werror]
       |                           ^~
 cc1: all warnings being treated as errors
 b1ad410
+Sat Mar 21 11:43:22 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:140:17: error: cast from pointer to integer of different size [-Werror=pointer-to-int-cast]
+  140 |             if ((int)top(pila) == 1) pop(pila);
+      |                 ^
+exercises.c:145:17: error: cast from pointer to integer of different size [-Werror=pointer-to-int-cast]
+  145 |             if ((int)top(pila) == 2) pop(pila);
+      |                 ^
+exercises.c:150:17: error: cast from pointer to integer of different size [-Werror=pointer-to-int-cast]
+  150 |             if ((int)top(pila) == 3) pop(pila);
+      |                 ^
+cc1: all warnings being treated as errors
+c9a7139
