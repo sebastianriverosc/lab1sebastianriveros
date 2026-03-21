@@ -374,3 +374,17 @@ stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is o
    14 | void *top(Stack *stack) { return first(stack); }
       |           ~~~~~~~^~~~~
 dbc4e43
+Sat Mar 21 09:25:07 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:105:7: error: ‘P3’ may be used uninitialized [-Werror=maybe-uninitialized]
+  105 |       push(P3, elem);
+      |       ^~~~~~~~~~~~~~
+exercises.c:101:11: note: ‘P3’ was declared here
+  101 |    Stack* P3;
+      |           ^~
+cc1: all warnings being treated as errors
+4b98d6e
