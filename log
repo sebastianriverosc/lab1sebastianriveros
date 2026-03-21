@@ -209,3 +209,16 @@ Sat Mar 21 08:46:06 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 0ae85d9
+Sat Mar 21 08:53:39 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:67:24: error: expected ‘;’ before ‘}’ token
+   67 |          aux = first(L)
+      |                        ^
+      |                        ;
+   68 |       }
+      |       ~                 
+1a2a256
