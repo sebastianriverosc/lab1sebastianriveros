@@ -473,3 +473,18 @@ exercises.c:101:4: error: ‘P3’ undeclared (first use in this function); did 
       |    P2
 exercises.c:101:4: note: each undeclared identifier is reported only once for each function it appears in
 7a4e84c
+Sat Mar 21 09:34:52 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:101:4: error: parameter names (without types) in function declaration [-Wdeclaration-missing-parameter-type]
+  101 |    Stack* create_stack(P3);
+      |    ^~~~~
+exercises.c:105:12: error: ‘P3’ undeclared (first use in this function); did you mean ‘P2’?
+  105 |       push(P3, elem);
+      |            ^~
+      |            P2
+exercises.c:105:12: note: each undeclared identifier is reported only once for each function it appears in
+8ad7398
