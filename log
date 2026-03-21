@@ -279,3 +279,54 @@ stack.h:17:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is o
       |           ~~~~~~~^~~~~
 cc1: all warnings being treated as errors
 66b5455
+Sat Mar 21 09:23:31 PM UTC 2026: 
+ exercises.c | 13 ++++++++-----
+ 1 file changed, 8 insertions(+), 5 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:101:4: error: unknown type name ‘stack’; did you mean ‘Stack’?
+  101 |    stack* P3;
+      |    ^~~~~
+      |    Stack
+exercises.c:103:16: error: comparison between pointer and integer [-Werror]
+  103 |    while (elem != -1)
+      |                ^~
+exercises.c:105:12: error: passing argument 1 of ‘push’ from incompatible pointer type [-Wincompatible-pointer-types]
+  105 |       push(P3, elem);
+      |            ^~
+      |            |
+      |            int *
+In file included from exercises.c:7:
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+exercises.c:110:15: error: passing argument 1 of ‘top’ from incompatible pointer type [-Wincompatible-pointer-types]
+  110 |    elem = top(P3);
+      |               ^~
+      |               |
+      |               int *
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+exercises.c:111:16: error: comparison between pointer and integer [-Werror]
+  111 |    while (elem != -1)
+      |                ^~
+exercises.c:114:11: error: passing argument 1 of ‘pop’ from incompatible pointer type [-Wincompatible-pointer-types]
+  114 |       pop(P3);
+      |           ^~
+      |           |
+      |           int *
+stack.h:17:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   17 | void *pop(Stack *stack) { return popFront(stack); }
+      |           ~~~~~~~^~~~~
+exercises.c:115:18: error: passing argument 1 of ‘top’ from incompatible pointer type [-Wincompatible-pointer-types]
+  115 |       elem = top(P3);
+      |                  ^~
+      |                  |
+      |                  int *
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+cc1: all warnings being treated as errors
+c26631e
