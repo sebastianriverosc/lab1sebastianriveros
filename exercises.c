@@ -130,7 +130,7 @@ int parentesisBalanceados(char *cadena) {
       {
          if (cadena[i] == '(')
          {
-            push(pila, cadena[i]);
+            push(pila, (void*)1);
          }
          if (cadena[i] == ')')
          {
