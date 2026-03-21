@@ -766,3 +766,17 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
       |                         ~~~~~~^~~~
 cc1: all warnings being treated as errors
 8bf545f
+Sat Mar 21 10:01:23 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:110:19: error: comparison between pointer and integer [-Werror]
+  110 |    while (top(P3) != -1)
+      |                   ^~
+cc1: all warnings being treated as errors
+03f2767
