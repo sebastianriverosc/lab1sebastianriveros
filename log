@@ -228,3 +228,54 @@ Sat Mar 21 08:54:17 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 b8cc99c
+Sat Mar 21 09:20:27 PM UTC 2026: 
+ exercises.c | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:101:4: error: unknown type name ‘stack’; did you mean ‘Stack’?
+  101 |    stack* P3;
+      |    ^~~~~
+      |    Stack
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:105:12: error: passing argument 1 of ‘push’ from incompatible pointer type [-Wincompatible-pointer-types]
+  105 |       push(P3, top(P1));
+      |            ^~
+      |            |
+      |            int *
+In file included from exercises.c:7:
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+exercises.c:109:15: error: passing argument 1 of ‘top’ from incompatible pointer type [-Wincompatible-pointer-types]
+  109 |    while (top(P3) != -1)
+      |               ^~
+      |               |
+      |               int *
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+exercises.c:109:19: error: comparison between pointer and integer [-Werror]
+  109 |    while (top(P3) != -1)
+      |                   ^~
+exercises.c:111:20: error: passing argument 1 of ‘top’ from incompatible pointer type [-Wincompatible-pointer-types]
+  111 |       push(P2, top(P3));
+      |                    ^~
+      |                    |
+      |                    int *
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+exercises.c:112:11: error: passing argument 1 of ‘pop’ from incompatible pointer type [-Wincompatible-pointer-types]
+  112 |       pop(P3);
+      |           ^~
+      |           |
+      |           int *
+stack.h:17:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   17 | void *pop(Stack *stack) { return popFront(stack); }
+      |           ~~~~~~~^~~~~
+cc1: all warnings being treated as errors
+66b5455
