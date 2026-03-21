@@ -60,10 +60,11 @@ retorne la suma de sus elementos.
 int sumaLista(List *L) {
    int *aux = first(L);
    int suma = 0;
-   while (*aux != NULL)
+   while (aux != NULL)
       {
          suma += *aux;
-         aux = next(L);
+         popFront(L);
+         aux = first(L);
       }
    return suma;
 }
