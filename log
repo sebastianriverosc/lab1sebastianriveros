@@ -605,3 +605,48 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
       |                         ~~~~~~^~~~
 cc1: all warnings being treated as errors
 ed9bc88
+Sat Mar 21 09:56:22 PM UTC 2026: 
+ exercises.c | 1 +
+ 1 file changed, 1 insertion(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:105:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  105 |       int elem = top(P1);
+      |                  ^~~
+exercises.c:106:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  106 |       push(P3, elem);
+      |                ^~~~
+      |                |
+      |                int
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:110:19: error: comparison between pointer and integer [-Werror]
+  110 |    while (top(P3) != -1)
+      |                   ^~
+exercises.c:112:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  112 |       int elem = top(P3);
+      |                  ^~~
+exercises.c:113:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  113 |       push(P1, elem);
+      |                ^~~~
+      |                |
+      |                int
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:114:16: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  114 |       push(P2, elem);
+      |                ^~~~
+      |                |
+      |                int
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+cc1: all warnings being treated as errors
+d282a3a

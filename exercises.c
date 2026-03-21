@@ -110,6 +110,7 @@ void copia_pila(Stack* P1, Stack* P2) {
    while (top(P3) != -1)
    {
       int elem = top(P3);
+      push(P1, elem);
       push(P2, elem);
       pop(P3);
    }
