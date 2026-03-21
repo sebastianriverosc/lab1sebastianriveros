@@ -388,3 +388,17 @@ exercises.c:101:11: note: ‘P3’ was declared here
       |           ^~
 cc1: all warnings being treated as errors
 4b98d6e
+Sat Mar 21 09:25:53 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:102:4: error: expected ‘,’ or ‘;’ before ‘int’
+  102 |    int *elem = top(P1);
+      |    ^~~
+exercises.c:103:12: error: ‘elem’ undeclared (first use in this function)
+  103 |    while (*elem != -1)
+      |            ^~~~
+exercises.c:103:12: note: each undeclared identifier is reported only once for each function it appears in
+feab5aa
