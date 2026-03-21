@@ -542,3 +542,29 @@ exercises.c:110:19: error: comparison between pointer and integer [-Werror]
       |                   ^~
 cc1: all warnings being treated as errors
 2578c9e
+Sat Mar 21 09:52:30 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:103:19: error: comparison between pointer and integer [-Werror]
+  103 |    while (top(P1) != -1)
+      |                   ^~
+exercises.c:105:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  105 |       int elem = top(P1);
+      |                  ^~~
+exercises.c:106:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  106 |       push(P3, (int*)elem);
+      |                ^
+exercises.c:110:19: error: comparison between pointer and integer [-Werror]
+  110 |    while (top(P3) != -1)
+      |                   ^~
+exercises.c:112:18: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  112 |       int elem = top(P3);
+      |                  ^~~
+exercises.c:113:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  113 |       push(P2, (int*)elem);
+      |                ^
+cc1: all warnings being treated as errors
+fc37f1d
