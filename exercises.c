@@ -128,11 +128,15 @@ int parentesisBalanceados(char *cadena) {
    int largo = strlen(cadena);
    for (int i = 0 ; i < largo ; i++)
       {
-         if (cadena[i] == '(')
+         if (cadena[i] == '(' || 
+            cadena[i] == '{' || 
+            cadena[i] == '[')
          {
             push(pila, (void*)1);
          }
-         if (cadena[i] == ')')
+         if (cadena[i] == ')' ||
+            cadena[i] == '}' ||
+            cadema[i] == ']')
          {
             pop(pila);
          }
