@@ -942,3 +942,63 @@ exercises.c:150:24: error: comparison between pointer and integer [-Werror]
 exercises.c:150:24: error: comparison with string literal results in unspecified behavior [-Werror=address]
 cc1: all warnings being treated as errors
 7b8543c
+Sat Mar 21 10:41:07 PM UTC 2026: 
+ exercises.c | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:128:21: error: comparison between pointer and integer [-Werror]
+  128 |    while (cadena[i] != NULL)
+      |                     ^~
+exercises.c:130:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  130 |          if (strcmp(cadena[i], "(") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+In file included from test.c:3:
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+exercises.c:134:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  134 |          if (strcmp(cadena[i], ")") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+exercises.c:138:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  138 |          if (strcmp(cadena[i], "{") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+exercises.c:142:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  142 |          if (strcmp(cadena[i], "}") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+exercises.c:146:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  146 |          if (strcmp(cadena[i], "[") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+exercises.c:150:27: error: passing argument 1 of ‘strcmp’ makes pointer from integer without a cast [-Wint-conversion]
+  150 |          if (strcmp(cadena[i], "]") == 0)
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/string.h:156:32: note: expected ‘const char *’ but argument is of type ‘char’
+  156 | extern int strcmp (const char *__s1, const char *__s2)
+      |                    ~~~~~~~~~~~~^~~~
+cc1: all warnings being treated as errors
+0cb1947

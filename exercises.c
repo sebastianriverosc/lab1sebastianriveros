@@ -127,30 +127,31 @@ int parentesisBalanceados(char *cadena) {
    int par1, par2, lla1, lla2, cor1, cor2, i = 0;
    while (cadena[i] != NULL)
       {
-         if (cadena[i] == "(")
+         if (strcmp(cadena[i], "(") == 0)
          {
             par1++;
          }
-         if (cadena[i] == ")")
+         if (strcmp(cadena[i], ")") == 0)
          {
             par2++;
          }
-         if (cadena[i] == "{")
+         if (strcmp(cadena[i], "{") == 0)
          {
             lla1++;
          }
-         if (cadena[i] == "}")
+         if (strcmp(cadena[i], "}") == 0)
          {
             lla2++;
          }
-         if (cadena[i] == "[")
+         if (strcmp(cadena[i], "[") == 0)
          {
             cor1++;
          }
-         if (cadena[i] == "]")
+         if (strcmp(cadena[i], "]") == 0)
          {
             cor2++;
          }
+         
 
          i++;
       }
